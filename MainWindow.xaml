@@ -1,0 +1,11 @@
+<Window x:Class="ProcessDemo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="WPF Demo" Height="300" Width="400">
+    <StackPanel Margin="10">
+        <Button Content="Запустить Notepad" Click="BtnNotepad_Click" Margin="5"/>
+        <Button Content="Обновить через Dispatcher" Click="BtnUpdate_Click" Margin="5"/>
+        <Button Content="CMD dir" Click="BtnCmd_Click" Margin="5"/>
+        <TextBox x:Name="textBox" Height="150" Margin="5" TextWrapping="Wrap" AcceptsReturn="True"/>
+    </StackPanel>
+</Window>
